@@ -18,10 +18,12 @@ RSpec.describe Meiri::Mannenreki::SolarLongitude do
     ['寒露', 2024, 10, 8,  4,  0, 195],
     ['立冬', 2024, 11, 7,  7, 20, 225],
     ['大雪', 2024, 12, 7,  0, 17, 255]
-].each do |name, y, m, d, h, mi, lon|
+  ].each do |name, y, m, d, h, mi, lon|
     it "#{y}年#{name}が#{m}/#{d} #{h}:#{format('%02d', mi)}になる" do
       result = SL.find_sekki(lon, y, m, d)
-      expect(result.strftime('%Y-%m-%d %H:%M')).to eq("#{y}-#{format('%02d', m)}-#{format('%02d', d)} #{format('%02d', h)}:#{format('%02d', mi)}")
+      official = DateTime.new(y, m, d, h, mi)
+      diff_sec = ((result - official) * 86_400).to_f.abs
+      expect(diff_sec).to be < 30
     end
   end
   it '1981年立秋が8/7 23:57になる' do
