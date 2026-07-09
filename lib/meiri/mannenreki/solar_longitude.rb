@@ -218,7 +218,6 @@ module Meiri
 
           # FK5補正 (Meeus 25.9): 世紀数
           t_c = (jde - 2_451_545.0) / 36_525.0
-          lambda_prime = theta - 1.397 * t_c - 0.00031 * t_c**2
           delta_theta = -0.09033 / 3600.0  # 秒 → 度
           # 追加のFK5補正項は緯度に効くもの、黄経への影響は上記で十分
           theta_fk5 = theta + delta_theta
@@ -260,8 +259,8 @@ module Meiri
             break if (high - low).to_f * 86_400 < 0.5
           end
 
-        low + (high - low) / 2
-      end
+          low + (high - low) / 2
+        end
     end
   end
 end

@@ -5,7 +5,7 @@ RSpec.describe Meiri::Mannenreki::SolarLongitude do
   SL =described_class
 
   # ---- 検証 ----
-  official_2024 = [
+  [
     ['小寒', 2024, 1,  6,  5, 49, 285],
     ['立春', 2024, 2,  4, 17, 27, 315],
     ['啓蟄', 2024, 3,  5, 11, 23, 345],
