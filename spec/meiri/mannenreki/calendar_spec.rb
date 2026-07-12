@@ -39,4 +39,19 @@ RSpec.describe Meiri::Mannenreki::Calendar do
       expect(C.hour_pillar(1981, 8, 7, 22, 0)).to eq([7, 11])
     end
   end
+
+  describe '2005/11/04 21:32' do
+    it '年柱が乙酉になる' do
+      expect(C.year_pillar(2005,11,04,21,32)).to eq([1,9])
+    end
+    it'月柱が丙戌になる' do
+      expect(C.month_pillar(2005,11,04,21,32)).to eq([2,10])
+    end
+    it '日柱が壬辰になる' do
+      expect(C.day_pillar(2005,11,04,21,32)).to eq([8, 4])
+    end
+    it '時柱が辛亥になる' do
+      expect(C.hour_pillar(2005,11,04,21,32)).to eq([7, 11])
+    end
+  end
 end
