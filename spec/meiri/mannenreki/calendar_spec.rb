@@ -8,9 +8,6 @@ RSpec.describe Meiri::Mannenreki::Calendar do
     it '年柱が癸卯になる' do
       expect(C.year_pillar(2024, 2, 4, 12, 0)).to eq([9, 3])
     end
-    it '年柱が癸卯になる' do
-      expect(C.year_pillar(2024, 2, 4, 12, 0)).to eq([9, 3])
-    end
 
     it '月柱が乙丑になる' do
       expect(C.month_pillar(2024, 2, 4, 12, 0)).to eq([1, 1])
