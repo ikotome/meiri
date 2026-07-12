@@ -1,6 +1,6 @@
 require 'spec_helper'
 
-Rspec.describe Meiri::ShityuSuimei::Chart do
+RSpec.describe Meiri::ShityuSuimei::Chart do
   describe 'of' do
     subject { desctribed_class.of(day_stem_index: day, target_stem_index:target)}
 
