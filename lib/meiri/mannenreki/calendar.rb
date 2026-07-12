@@ -34,7 +34,8 @@ module Meiri
         {
           year:  year_pillar(y, m, d, h, min),
           month: month_pillar(y, m, d, h, min),
-          day:   day_pillar(y, m, d, h, min)
+          day:   day_pillar(y, m, d, h, min),
+          hour:  hour_pillar(y, m, d, h, min)
         }
       end
 
