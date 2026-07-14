@@ -3,3 +3,8 @@ inherit_from: .rubocop_todo.yml
 AllCops:
   NewCops: enable
   SuggestExtensions: false
+
+# specはDSLの性質上ブロックが長くなるので除外（一般的な慣習）
+Metrics/BlockLength:
+  Exclude:
+    - "spec/**/*"

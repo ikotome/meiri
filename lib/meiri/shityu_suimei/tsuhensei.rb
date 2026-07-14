@@ -1,5 +1,5 @@
 module Meiri
-  module Mannenreki
+  module ShityuSuimei
     # 通変星: 日干から見た対象天干の関係を10種に分類する
     #
     # 五行のdiff (0..4) と 陰陽一致(bool) の組み合わせで

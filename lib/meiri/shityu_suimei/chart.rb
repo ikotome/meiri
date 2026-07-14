@@ -1,4 +1,5 @@
 require 'meiri/mannenreki/calendar'
+require 'meiri/shityu_suimei/tsuhensei'
 
 module Meiri
   module ShityuSuimei
@@ -19,7 +20,6 @@ module Meiri
           target_stem_index: year_pillar[0]
         )
       end
-      
     end
   end
 end
