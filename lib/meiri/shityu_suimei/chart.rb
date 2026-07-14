@@ -12,6 +12,14 @@ module Meiri
       def month_pillar = @pillars[:month]
       def day_pillar =   @pillars[:day]
       def hour_pillar =  @pillars[:hour]
+
+      def year_tsuhensei
+        Tsuhensei.of(
+          day_stem_index: day_pillar[0],
+          target_stem_index: year_pillar[0]
+        )
+      end
+      
     end
   end
 end
