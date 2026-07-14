@@ -45,5 +45,18 @@ RSpec.describe Meiri::ShityuSuimei::Chart do
         expect(described_class.of(day_stem_idx: 9, target_stem_idx: 1)).to eq :傷官
       end
     end
+
+    context '日干=甲(0)で10種を網羅' do
+      it { expect(described_class.of(day_stem_idx: 0, target_stem_idx: 0)).to eq :比肩 } # 甲(木陽)
+      it { expect(described_class.of(day_stem_idx: 0, target_stem_idx: 1)).to eq :劫財 } # 乙(木陰)
+      it { expect(described_class.of(day_stem_idx: 0, target_stem_idx: 2)).to eq :食神 } # 丙(火陽)
+      it { expect(described_class.of(day_stem_idx: 0, target_stem_idx: 3)).to eq :傷官 } # 丁(火陰)
+      it { expect(described_class.of(day_stem_idx: 0, target_stem_idx: 4)).to eq :偏財 } # 戊(土陽)
+      it { expect(described_class.of(day_stem_idx: 0, target_stem_idx: 5)).to eq :正財 } # 己(土陰)
+      it { expect(described_class.of(day_stem_idx: 0, target_stem_idx: 6)).to eq :偏官 } # 庚(金陽)
+      it { expect(described_class.of(day_stem_idx: 0, target_stem_idx: 7)).to eq :正官 } # 辛(金陰)
+      it { expect(described_class.of(day_stem_idx: 0, target_stem_idx: 8)).to eq :偏印 } # 壬(水陽)
+      it { expect(described_class.of(day_stem_idx: 0, target_stem_idx: 9)).to eq :印綬 } # 癸(水陰)
+    end
   end
 end
