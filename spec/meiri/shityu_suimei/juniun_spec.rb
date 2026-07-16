@@ -50,20 +50,20 @@ RSpec.describe Meiri::ShityuSuimei::Juniun do
         expect(described_class.of(day_stem_index: 8, target_branch_index: 9)).to eq :沐浴
       end
     end
-  end
 
-  context '日干=甲(0)で12種を網羅' do
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 11)).to eq :長生 } # 子(0)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 0)).to eq :沐浴 } # 丑(1)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 1)).to eq :冠帯 } # 寅(2)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 2)).to eq :建禄 } # 卯(3)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 3)).to eq :帝旺 } # 辰(4)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 4)).to eq :衰 }     # 巳(5)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 5)).to eq :病 }     # 午(6)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 6)).to eq :死 }     # 未(7)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 7)).to eq :墓 }     # 申(8)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 8)).to eq :絶 }     # 酉(9)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 9)).to eq :胎 } # 戌(10)
-    it { expect(described_class.of(day_stem_index: 0, target_branch_index: 10)).to eq :養 } # 亥(11)
+    context '日干=甲(0)で12種を網羅' do
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 11)).to eq :長生 } # 亥(0)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 0)).to eq :沐浴 } # 子(1)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 1)).to eq :冠帯 } # 丑(2)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 2)).to eq :建禄 } # 寅(3)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 3)).to eq :帝旺 } # 卯(4)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 4)).to eq :衰 }     # 辰(5)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 5)).to eq :病 }     # 巳(6)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 6)).to eq :死 }     # 午(7)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 7)).to eq :墓 }     # 未(8)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 8)).to eq :絶 }     # 申(9)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 9)).to eq :胎 } # 酉(10)
+      it { expect(described_class.of(day_stem_index: 0, target_branch_index: 10)).to eq :養 } # 戌(11)
+    end
   end
 end
