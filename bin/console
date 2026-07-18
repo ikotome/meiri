@@ -3,6 +3,19 @@
 require "bundler/setup"
 require "meiri"
 
+# デモ用: [天干idx, 地支idx] を干支の文字にする
+def kanji(pillar)
+  "#{Meiri::Mannenreki::Constants::TENKAN[pillar[0]]}#{Meiri::Mannenreki::Constants::TISHI[pillar[1]]}"
+end
+
+# デモ用: 命式を一気に表示する
+def meishiki(chart)
+  puts "年柱: #{kanji(chart.year_pillar)}"
+  puts "月柱: #{kanji(chart.month_pillar)}"
+  puts "日柱: #{kanji(chart.day_pillar)}"
+  puts "時柱: #{kanji(chart.hour_pillar)}"
+end
+
 # You can add fixtures and/or initialization code here to make experimenting
 # with your gem easier. You can also use a different console, if you like.
 
